@@ -1,0 +1,10 @@
+# Derleme ciktilari
+Debug/
+Release/
+bin/
+obj/
+
+# Kisisel ayarlar
+.launches/
+*.suo
+*.user
