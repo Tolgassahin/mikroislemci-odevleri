@@ -1,4 +1,4 @@
-# Mikroişlemci Ödevleri
+# Mikroişlemci
 
 Tiva C TM4C123GXL kartı ile yapılan 5 ödev.
 
